@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeshProto — Open Agentic Web Capability Handshake &amp; Protocol Sandbox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600;700&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="xuan-shell">
+    <header class="xuan-header">
+      <div>
+        <div class="seal-row">
+          <span class="seal seal-indigo">OPEN AGENTIC WEB ($10,000 · COGNIZANT)</span>
+          <span class="seal">C++17 DETERMINISTIC PROTOCOL FSM</span>
+          <span class="seal seal-red">ZERO UNAUTHORIZED TOOL ESCALATION</span>
+        </div>
+        <h1>MeshProto</h1>
+        <p class="subtitle">
+          Capability-scoped agent-to-agent handshake verifier enforcing strict DISCOVER → NEGOTIATE → ESCROW → EXECUTE → ATTEST transitions with instant replay-nonce and scope-escalation rejection.
+        </p>
+      </div>
+      <div class="xuan-kpis">
+        <div class="xk">
+          <span class="xkl">Final FSM State</span>
+          <strong class="xkv" id="k-state">—</strong>
+        </div>
+        <div class="xk">
+          <span class="xkl">Steps Verified</span>
+          <strong class="xkv" id="k-steps">—</strong>
+        </div>
+        <div class="xk">
+          <span class="xkl">C++17 Verify</span>
+          <strong class="xkv indigo">&lt; 2 µs</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="fault-bar" id="fault-bar">
+      <span class="flbl">Inject Multi-Agent Protocol Fault:</span>
+      <div class="fbtns">
+        <button class="mbtn active" id="f-nominal" data-mode="nominal">Nominal 5-Step Attestation</button>
+        <button class="mbtn mbtn-red" id="f-scope" data-mode="scope_escalation">Scope Escalation (admin:wire_transfer)</button>
+        <button class="mbtn mbtn-red" id="f-replay" data-mode="replay_nonce">Replay Nonce Attack (n-102)</button>
+        <button class="mbtn mbtn-amber" id="f-ttl" data-mode="lease_expired">Expired Lease TTL (0 ms)</button>
+      </div>
+    </section>
+
+    <main class="xuan-grid">
+      <section class="xuan-card" id="seq-panel">
+        <div class="chead">
+          <div>
+            <h2>Agent-to-Agent Protocol Sequence Diagram</h2>
+            <p class="hint">Indigo solid = verified transition · Vermilion seal = deterministic FSM halt before execution</p>
+          </div>
+          <span class="mono-seal" id="verdict-seal">ATTESTED</span>
+        </div>
+        <div class="svg-wrap">
+          <svg id="seq-svg" viewBox="0 0 660 315" role="img" aria-label="Agent protocol sequence diagram"></svg>
+        </div>
+      </section>
+
+      <section class="xuan-card" id="trace-panel">
+        <div class="chead">
+          <div>
+            <h2>Frame-by-Frame Capability &amp; Nonce Trace</h2>
+            <p class="hint">Every JSON-RPC agent hop is audited against allowlisted scopes, nonces, and TTL.</p>
+          </div>
+        </div>
+        <div id="trace-list" class="trace-list"></div>
+      </section>
+    </main>
+
+    <footer class="xuan-footer">
+      <span>Engine: C++17 Protocol FSM (4/4 assertions) + Python FastAPI + SQLite WAL + TypeScript</span>
+      <span>Notice: Open reference protocol prototype for Open Agentic Web Challenge — not an official W3C/IETF standard.</span>
+    </footer>
+  </div>
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>
